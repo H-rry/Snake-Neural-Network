@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "TU8gDpfZz4H4h7+4FyjCkEC5eKF5ObDXcvULY3tGgIiqzwsoJDw5nA2Fj+dNXg8UdmfrffKs7QlLXnRUlOKsfg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Harry\\source\\repos\\ComputerScience NEA Snake Neural Network\\ComputerScience NEA Snake Neural Network\\ComputerScience NEA Snake Neural Network.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Harry\\.nuget\\packages\\mathnet.numerics\\5.0.0\\mathnet.numerics.5.0.0.nupkg.sha512",
+    "C:\\Users\\Harry\\.nuget\\packages\\mathnet.numerics.data.text\\5.0.0\\mathnet.numerics.data.text.5.0.0.nupkg.sha512",
+    "C:\\Users\\Harry\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.26\\microsoft.windowsdesktop.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Harry\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.26\\microsoft.netcore.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Harry\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.26\\microsoft.aspnetcore.app.ref.6.0.26.nupkg.sha512",
+    "C:\\Users\\Harry\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.26\\microsoft.netcore.app.host.win-x64.6.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}

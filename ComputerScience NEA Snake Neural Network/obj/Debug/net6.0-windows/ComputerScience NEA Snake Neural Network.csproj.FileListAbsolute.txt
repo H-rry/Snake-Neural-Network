@@ -1,0 +1,20 @@
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience_NEA_Snake_Neural_Network.Form1.resources
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.csproj.GenerateResource.cache
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.AssemblyInfoInputs.cache
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.AssemblyInfo.cs
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.csproj.CoreCompileInputs.cache
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\bin\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.exe
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\bin\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.deps.json
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\bin\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.runtimeconfig.json
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\bin\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.dll
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\bin\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.pdb
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.dll
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\refint\ComputerScience NEA Snake Neural Network.dll
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.pdb
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.genruntimeconfig.cache
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ref\ComputerScience NEA Snake Neural Network.dll
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.csproj.AssemblyReference.cache
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\bin\Debug\net6.0-windows\MathNet.Numerics.dll
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\bin\Debug\net6.0-windows\MathNet.Numerics.Data.Text.dll
+C:\Users\Harry\source\repos\ComputerScience NEA Snake Neural Network\ComputerScience NEA Snake Neural Network\obj\Debug\net6.0-windows\ComputerScience NEA Snake Neural Network.csproj.CopyComplete
